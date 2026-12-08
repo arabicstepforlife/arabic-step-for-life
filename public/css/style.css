@@ -173,7 +173,7 @@ ul{padding:0;margin:0;list-style:none}
 .hero__media img,.hero__media iframe{width:100%;height:100%;object-fit:cover;object-position:center 35%;border:0;display:block}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:64px;z-index:0;pointer-events:none;
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath d='M0 42 C240 82 480 2 760 32 S1200 72 1440 22 V80 H0Z' fill='%23C77B61'/%3E%3Cpath d='M0 54 C240 94 480 14 760 44 S1200 84 1440 34 V80 H0Z' fill='%23F8F4EC'/%3E%3C/svg%3E") center bottom/100% 100% no-repeat}
-.hero__inner{position:relative;z-index:1;width:100%}
+.hero__inner{position:relative;z-index:1}
 .hero__content{max-width:520px}
 .hero--wide .hero__content{max-width:640px}
 .hero h1{margin-bottom:.45em}
