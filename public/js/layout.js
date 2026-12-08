@@ -124,9 +124,9 @@
       <div><h3>Quick Links</h3><ul class="footer-links"><li><a href="/index.html">Home</a></li><li><a href="/about.html">About Us</a></li><li><a href="/programs.html">Our Programs</a></li><li><a href="/contact.html">Contact Us</a></li></ul></div>
       <div><h3>Get Involved</h3><ul class="footer-links"><li><a href="/contact.html?subject=Volunteering">Volunteer</a></li><li><a href="/donate.html">Donate</a></li><li><a href="/contact.html?subject=Partnership">Partner With Us</a></li><li><a href="/get-involved.html">Ways to Help</a></li></ul></div>
       <div><h3>Contact Us</h3><ul class="footer-contact">
-        <li>${ICONS.mail}<a href="/contact.html"><span class="ph" title="Placeholder: replace with confirmed information">info@your-domain.org</span></a></li>
+        <li>${ICONS.mail}<a href="mailto:arabicstepforlife@gmail.com">arabicstepforlife@gmail.com</a></li>
         <li>${ICONS.phone}<span class="ph" title="Placeholder: replace with confirmed information">(000) 000-0000</span></li>
-        <li>${ICONS.pin}<span class="placeholder-note">[Placeholder — address to be provided by the organization]</span></li>
+        <li>${ICONS.pin}<span>170 Bowdoin St, Malden, MA 02148, United States</span></li>
         <li>${ICONS.pin}United States</li>
       </ul></div>
       <div><h3>Follow Us</h3><div class="socials">
