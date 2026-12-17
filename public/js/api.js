@@ -73,10 +73,10 @@ function categoryPill(cat) {
    shipped by the original seed are swapped for illustrations, so existing
    databases pick up the new look without re-seeding. */
 const PROGRAM_IMAGES = {
-  BURN_SUPPORT: '/assets/images/burn-care.svg',
-  NEWCOMER: '/assets/images/newcomer-family.svg',
-  ARABIC: '/assets/images/arabic-class.svg',
-  COMMUNITY: '/assets/images/community-sunset.svg'
+  BURN_SUPPORT: '/assets/images/cards/burn.jpg',
+  NEWCOMER: '/assets/images/cards/newcomer.jpg',
+  ARABIC: '/assets/images/cards/arabic.jpg',
+  COMMUNITY: '/assets/images/cards/community.jpg'
 };
 const SEED_STOCK_PHOTOS = [
   'photo-1576091160550-2173dba999ef',
