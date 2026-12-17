@@ -531,3 +531,8 @@ dialog::backdrop{background:rgba(27,71,68,.55);backdrop-filter:blur(3px)}
   .hero{flex-direction:column;justify-content:center}
   .hero__media--unit{position:relative;inset:auto;top:auto;transform:none;order:2;width:min(340px,86vw);margin:1.6rem auto 0}
 }
+
+/* Round 2: bilingual units in remaining spots (2026-12-17) */
+.about-block__photo--unit{aspect-ratio:auto;max-height:none}
+.about-block__photo--unit .unit-img{max-width:440px}
+@media(max-width:900px){.about-block__photo--unit{max-height:none;aspect-ratio:auto}}
